@@ -1,0 +1,8 @@
+_pycache_/
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
